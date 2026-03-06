@@ -1,0 +1,43 @@
+header {
+  background-color: $color-dark;
+  padding: 0.75rem 1.5rem;
+}
+
+header > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header > div .logo-navbar {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: $color-white;
+}
+
+.primary-navbar {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.primary-navbar a {
+  color: $color-white;
+  text-decoration: none;
+  font-size: 1rem;
+  position: relative;
+}
+
+.primary-navbar a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: $color-bg-main;
+  transition: width 0.2s ease;
+}
+
+.primary-navbar a:hover::after {
+  width: 100%;
+}

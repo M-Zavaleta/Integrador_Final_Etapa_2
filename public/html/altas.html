@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Altas - Dalpz</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="icon" href="../media/img/logos/icono-logo-recortado.jpg" type="image/jpeg">
+  <script src="../js/altas.js" defer></script>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="logo-navbar">Dalpz</div>
+      <nav class="primary-navbar">
+        <a href="../index.html">Inicio</a>
+        <a href="altas.html">Altas</a>
+        <a href="nosotros.html">Nosotros</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="forms">
+      <h1 class="forms__title">Altas</h1>
+      <form id="altaForm" class="form form--product" action="#" method="post" enctype="multipart/form-data">
+
+        <label class="form__label" for="nombre">Nombre <span>*</span></label>
+        <input class="form__input" type="text" id="nombre" name="nombre" required placeholder="Nombre del producto">
+
+        <label class="form__label" for="marca">Marca <span>*</span></label>
+        <input class="form__input" type="text" id="marca" name="marca" required placeholder="Marca del producto">
+
+        <label class="form__label" for="precio">Precio <span>*</span></label>
+        <input class="form__input" type="number" id="precio" name="precio" required min="0" step="0.01" placeholder="0.00">
+
+        <label class="form__label" for="stock">Stock <span>*</span></label>
+        <input class="form__input" type="number" id="stock" name="stock" required min="0" placeholder="Cantidad disponible">
+
+        <label class="form__label" for="categoria">Categoría</label>
+        <input class="form__input" type="text" id="categoria" name="categoria" placeholder="Proteína, Creatina, etc">
+
+        <label class="form__label" for="tipo">Tipo</label>
+        <input class="form__input" type="text" id="tipo" name="tipo" placeholder="Whey, Aislada, etc">
+
+        <label class="form__label" for="sabor">Sabor</label>
+        <input class="form__input" type="text" id="sabor" name="sabor" placeholder="Chocolate, Vainilla, etc">
+
+        <label class="form__label" for="peso">Peso</label>
+        <input class="form__input" type="text" id="peso" name="peso" placeholder="1kg, 2kg, 5lb">
+
+        <label class="form__label" for="descripcion">Descripción</label>
+        <textarea class="form__textarea" id="descripcion" name="descripcion" rows="5" placeholder="Descripción del producto"></textarea>
+
+        <label class="form__label" for="imagen">URL de imagen</label>
+        <input class="form__input" type="text" id="imagen" name="imagen" placeholder="https://example.com/imagen.jpg">
+
+        <div class="form__actions">
+          <button class="form__button form__button--primary" type="submit">Guardar</button>
+          <button class="form__button form__button--secondary" type="reset">Limpiar</button>
+        </div>
+
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <p>&copy; <span id="year">2025</span> — Integrador Zavaleta</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

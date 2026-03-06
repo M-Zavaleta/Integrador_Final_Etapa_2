@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dalpz</title>
+
+  <link rel="stylesheet" href="./css/main.css">
+  <script src="./js/productos.js" defer></script>
+  <script src="./js/carrito.js" defer></script>
+</head>
+
+<body>
+
+<header>
+  <div>
+
+    <div class="logo-navbar">Dalpz </div>
+
+    <nav class="primary-navbar">
+      <a href="#">Productos</a>
+      <a href="./html/altas.html">Altas</a>
+      <a href="./html/nosotros.html">Nosotros</a>
+
+      <a href="#" id="carritoBtn">
+        🛒 <span id="contadorCarrito">0</span>
+      </a>
+
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+<section class="front-image">
+  <img src="./media/img/fondos/fondo-1.jpg">
+</section>
+
+<section class="cards-container" id="cardsContainer">
+
+  <!-- PRODUCTOS VIENEN DESDE JS -->
+
+</section>
+
+</main>
+
+<footer>
+  <div>
+    <p>© <span id="year"></span> Dalpz</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear()
+</script>
+
+</body>
+</html>
