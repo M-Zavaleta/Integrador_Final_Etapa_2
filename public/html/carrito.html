@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrito | Cuervo Power</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="icon" href="../media/img/logos/icono-logo-recortado.png" type="image/png">
+
+</head>
+
+<body>
+
+  <header>
+    <div>
+      <div class="logo-navbar">Cuervo Power</div>
+      <nav class="primary-navbar">
+        <a href="../index.html">Inicio</a>
+        <a href="altas.html">Altas</a>
+        <a href="nosotros.html">Nosotros</a>
+      </nav>
+    </div>
+  </header>
+
+<section class="carrito">
+
+  <h1>Tu carrito</h1>
+
+  <div id="carritoProductos"></div>
+
+  <div class="carrito__resumen">
+    <h3>Total: $<span id="totalCarrito">0</span></h3>
+
+    <button class="vaciar" onclick="vaciarCarrito()">
+      Vaciar carrito
+    </button>
+
+    <button class="comprar" onclick="finalizarCompra()">
+      Finalizar compra
+    </button>
+
+  </div>
+
+</section>
+
+<script src="../js/carrito.js"></script>
+
+</body>
+</html>
+```

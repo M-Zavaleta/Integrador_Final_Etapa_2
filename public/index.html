@@ -4,9 +4,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dalpz</title>
+  <title>Cuervo Power</title>
 
   <link rel="stylesheet" href="./css/main.css">
+  <link rel="icon" href="./media/img/logos/icono-logo-recortado.png" type="image/png">
+
   <script src="./js/productos.js" defer></script>
   <script src="./js/carrito.js" defer></script>
 </head>
@@ -16,14 +18,14 @@
 <header>
   <div>
 
-    <div class="logo-navbar">Dalpz </div>
+    <div class="logo-navbar">Cuervo Power </div>
 
     <nav class="primary-navbar">
       <a href="#">Productos</a>
       <a href="./html/altas.html">Altas</a>
       <a href="./html/nosotros.html">Nosotros</a>
 
-      <a href="#" id="carritoBtn">
+      <a href="./html/carrito.html" id="carritoBtn">
         🛒 <span id="contadorCarrito">0</span>
       </a>
 
@@ -38,17 +40,19 @@
   <img src="./media/img/fondos/fondo-1.jpg">
 </section>
 
-<section class="cards-container" id="cardsContainer">
+<section class="productos">
 
-  <!-- PRODUCTOS VIENEN DESDE JS -->
+  <div id="contenedor-productos" class="productos-grid"></div>
 
 </section>
+
+<script src="js/productos.js"></script>
 
 </main>
 
 <footer>
   <div>
-    <p>© <span id="year"></span> Dalpz</p>
+    <p>© <span id="year"></span> Cuervo Power</p>
   </div>
 </footer>
 
